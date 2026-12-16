@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "MindPlay Games \u2014 Personal Playground",
+  "short_name": "MindPlay",
+  "description": "Play. Grow. Unwind. A family-friendly games playground.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5ef",
+  "theme_color": "#345f53",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
