@@ -1,4 +1,4 @@
-const CACHE = 'mindplay-v04-20261216-1';
+const CACHE = 'mindplay-v041-20261216-2';
 const ASSETS = ['./index.html','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('mindplay-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
